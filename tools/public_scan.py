@@ -169,8 +169,8 @@ def _scan_pdf(rel, data, problems):
     with tempfile.TemporaryDirectory() as td:
         f = Path(td) / 'x.pdf'
         f.write_bytes(data)
-        txt = subprocess.run(['pdftotext', '-q', str(f), '-'], capture_output=True, text=True).stdout
-        info = subprocess.run(['pdfinfo', str(f)], capture_output=True, text=True).stdout
+        txt = subprocess.run(['pdftotext', '-q', str(f), '-'], capture_output=True, text=True, encoding='utf-8', errors='replace').stdout or ''
+        info = subprocess.run(['pdfinfo', str(f)], capture_output=True, text=True, encoding='utf-8', errors='replace').stdout
     _scan_text(rel + '!text', txt, problems)
     _scan_text(rel + '!info', info, problems)
 

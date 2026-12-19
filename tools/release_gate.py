@@ -51,14 +51,14 @@ import shutil, subprocess
 _pdf = ROOT / 'docs/examples/ATLAS_Illustrative_Cargo_Demonstration.pdf'
 if _pdf.exists() and shutil.which('pdftotext'):
     _rel = json.loads((ROOT / 'config/release.json').read_text())['portfolio_release']
-    _txt = subprocess.run(['pdftotext', str(_pdf), '-'], capture_output=True, text=True).stdout
+    _txt = subprocess.run(['pdftotext', str(_pdf), '-'], capture_output=True, text=True, encoding='utf-8', errors='replace').stdout
     if f'portfolio release {_rel}' not in ' '.join(_txt.split()):
         errors.append(f'docs/examples PDF does not carry portfolio release {_rel}: re-run tools/render_example_pdf.py')
 elif _pdf.exists():
     print('NOTE: pdftotext not found; the PDF release stamp was not checked')
 if _results and shutil.which('pdftotext'):
     _rel2 = json.loads((ROOT / 'config/release.json').read_text())['portfolio_release']
-    _pt = ' '.join(subprocess.run(['pdftotext', str(ROOT / 'docs/PAPER.pdf'), '-'], capture_output=True, text=True).stdout.split())
+    _pt = ' '.join(subprocess.run(['pdftotext', str(ROOT / 'docs/PAPER.pdf'), '-'], capture_output=True, text=True, encoding='utf-8', errors='replace').stdout.split())
     if f'portfolio release v{_rel2}' not in _pt:
         errors.append(f'docs/PAPER.pdf does not carry portfolio release v{_rel2}: re-run tools/render_docs.py')
 if PUBLIC:
@@ -107,11 +107,11 @@ if '--public' in sys.argv:
             errors.append(f'{_bad} present in public tree (history may hold withheld data)')
 import subprocess as _sp
 if '--public' not in sys.argv and (ROOT / 'evidence/legislation/primary_text').exists():
-    _l = _sp.run([sys.executable, '-B', str(ROOT / 'tools/verify_legal_text.py')], capture_output=True, text=True)
+    _l = _sp.run([sys.executable, '-B', str(ROOT / 'tools/verify_legal_text.py')], capture_output=True, text=True, encoding='utf-8', errors='replace')
     if _l.returncode:
         errors.append('legal text archive check failed: ' + _l.stdout.strip().replace('\n', ' | '))
 if not errors and not PUBLIC:
-    _r = _sp.run([sys.executable, '-B', str(ROOT / 'tools/cross_check.py')], capture_output=True, text=True)
+    _r = _sp.run([sys.executable, '-B', str(ROOT / 'tools/cross_check.py')], capture_output=True, text=True, encoding='utf-8', errors='replace')
     if _r.returncode:
         errors.append('cross_check failed: ' + _r.stdout.strip().replace('\n', ' | '))
 if errors:

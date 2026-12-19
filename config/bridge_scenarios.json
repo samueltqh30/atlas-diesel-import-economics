@@ -1,0 +1,5 @@
+[
+  {"name":"base"},
+  {"name":"higher_freight","freight_usd_per_loaded_mt":"35"},
+  {"name":"higher_wholesale_discount","wholesale_discount_usd_per_delivered_mt":"20"}
+]

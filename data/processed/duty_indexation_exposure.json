@@ -1,0 +1,115 @@
+{
+  "classification": "HYPOTHESIS_TIMING_EXPOSURE_NOT_VERIFIED_OPPORTUNITY",
+  "scenario": "assumptions_base",
+  "summary_by_lag": {
+    "lag_0d": {
+      "weeks_evaluated": 156,
+      "weeks_with_step": 0,
+      "share_of_weeks": 0.0,
+      "mean_extra_duty_per_cargo_usd_when_hit": 0.0,
+      "max_extra_duty_per_cargo_usd": 0.0,
+      "max_ceiling_shift_usd_per_loaded_mt": 0.0,
+      "all_steps_are_increases": true
+    },
+    "lag_7d": {
+      "weeks_evaluated": 155,
+      "weeks_with_step": 6,
+      "share_of_weeks": 0.03870967741935484,
+      "mean_extra_duty_per_cargo_usd_when_hit": 262304.35558882233,
+      "max_extra_duty_per_cargo_usd": 505667.30568862276,
+      "max_ceiling_shift_usd_per_loaded_mt": -14.37673832188404,
+      "all_steps_are_increases": true
+    },
+    "lag_14d": {
+      "weeks_evaluated": 154,
+      "weeks_with_step": 12,
+      "share_of_weeks": 0.07792207792207792,
+      "mean_extra_duty_per_cargo_usd_when_hit": 262139.38385728546,
+      "max_extra_duty_per_cargo_usd": 505667.30568862276,
+      "max_ceiling_shift_usd_per_loaded_mt": -14.37673832188404,
+      "all_steps_are_increases": true
+    },
+    "lag_21d": {
+      "weeks_evaluated": 153,
+      "weeks_with_step": 18,
+      "share_of_weeks": 0.11764705882352941,
+      "mean_extra_duty_per_cargo_usd_when_hit": 262668.2467232202,
+      "max_extra_duty_per_cargo_usd": 505667.30568862276,
+      "max_ceiling_shift_usd_per_loaded_mt": -14.37673832188404,
+      "all_steps_are_increases": true
+    }
+  },
+  "indexation_steps": [
+    {
+      "effective_date": "2023-02-01",
+      "weekday": "Wednesday",
+      "from_aud_per_litre": "0.460",
+      "to_aud_per_litre": "0.477",
+      "step_cpl": 1.7,
+      "usd_per_delivered_mt": 14.377724550898204,
+      "extra_duty_per_35kt_cargo_usd": 502465.52874251496,
+      "fx_used": 0.7062,
+      "fx_week": "2023-02-03"
+    },
+    {
+      "effective_date": "2023-08-01",
+      "weekday": "Tuesday",
+      "from_aud_per_litre": "0.477",
+      "to_aud_per_litre": "0.488",
+      "step_cpl": 1.1,
+      "usd_per_delivered_mt": 8.659041916167665,
+      "extra_duty_per_35kt_cargo_usd": 302611.86736526946,
+      "fx_used": 0.6573,
+      "fx_week": "2023-08-04"
+    },
+    {
+      "effective_date": "2024-02-05",
+      "weekday": "Monday",
+      "from_aud_per_litre": "0.488",
+      "to_aud_per_litre": "0.496",
+      "step_cpl": 0.8,
+      "usd_per_delivered_mt": 6.320479041916168,
+      "extra_duty_per_35kt_cargo_usd": 220884.94131736527,
+      "fx_used": 0.6597,
+      "fx_week": "2024-02-02"
+    },
+    {
+      "effective_date": "2024-08-05",
+      "weekday": "Monday",
+      "from_aud_per_litre": "0.496",
+      "to_aud_per_litre": "0.506",
+      "step_cpl": 1.0,
+      "usd_per_delivered_mt": 7.802395209580839,
+      "extra_duty_per_35kt_cargo_usd": 272674.20658682636,
+      "fx_used": 0.6515,
+      "fx_week": "2024-08-02"
+    },
+    {
+      "effective_date": "2025-02-03",
+      "weekday": "Monday",
+      "from_aud_per_litre": "0.506",
+      "to_aud_per_litre": "0.508",
+      "step_cpl": 0.2,
+      "usd_per_delivered_mt": 1.4910179640718564,
+      "extra_duty_per_35kt_cargo_usd": 52107.350299401194,
+      "fx_used": 0.6225,
+      "fx_week": "2025-01-31"
+    },
+    {
+      "effective_date": "2025-08-04",
+      "weekday": "Monday",
+      "from_aud_per_litre": "0.508",
+      "to_aud_per_litre": "0.516",
+      "step_cpl": 0.8,
+      "usd_per_delivered_mt": 6.165269461077845,
+      "extra_duty_per_35kt_cargo_usd": 215460.75449101796,
+      "fx_used": 0.6435,
+      "fx_week": "2025-08-01"
+    }
+  ],
+  "caveats": [
+    "Rate-at-entry rule taken from ACN 2022/41 wording; Customs Act s 132 text not verified.",
+    "Whether entry can be timed (or warehousing used) is unverified; consult a licensed customs broker.",
+    "Per-cargo figures assume FOB fixed at pricing and 34,947.5 MT delivered."
+  ]
+}

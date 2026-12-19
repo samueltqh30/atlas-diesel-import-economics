@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/raw/
+data/processed/
+data/discovered_reports.csv
+data/discovery_errors.txt
+data/report_urls.txt
+*.egg-info/
+build_output/
+demo_output/
+.mypy_cache/
+.ruff_cache/

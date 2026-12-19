@@ -1,0 +1,14 @@
+{
+  "schema": "atlas.named_scenarios/1",
+  "status": "HYPOTHETICAL: coherent narratives built from item values inside the assumptions.json ranges; none is an estimate or a forecast of actual costs. Items not listed take their base value.",
+  "scenarios": [
+    {"id": "S_base", "label": "Base stack (v0.1 continuity)", "overrides": {},
+     "narrative": "Legacy placeholder stack carried forward for continuity; freight, discount and premium are unsupported."},
+    {"id": "S_freight_port", "label": "Tight freight and port delay", "overrides": {"freight": 40, "terminal_wharfage": 18, "delay_allowance": 30000},
+     "narrative": "Clean-tanker market tight and a berth wait: higher charter cost, higher terminal charge, a demurrage-type allowance. TGP assumed realisable at the base discount."},
+    {"id": "S_weak_offtake", "label": "Off-list offtake", "overrides": {"wholesale_discount": 25},
+     "narrative": "Product is sold into competitive wholesale below posted TGP. Freight and terminal at base."},
+    {"id": "S_full_cost", "label": "Full-cost stress", "overrides": {"freight": 40, "terminal_wharfage": 18, "delay_allowance": 30000, "quality_premium": 8, "wholesale_discount": 20},
+     "narrative": "All of the above plus a Singapore-spec-to-Australian-spec premium and a moderate off-list discount. Used as a coherent upper case instead of setting every item to its extreme at once."}
+  ]
+}

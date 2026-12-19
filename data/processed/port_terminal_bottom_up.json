@@ -1,0 +1,147 @@
+{
+ "fx_usd_per_aud": 0.63,
+ "delivered_mt": 34947.5,
+ "cases": [
+  {
+   "vessel": "MR1 ~20,000 GT",
+   "berth": "24 h berth (about 1,500 t/h)",
+   "wharfage_basis": "1 RT per tonne",
+   "navigation_pilotage_usd_per_dmt": 0.5715512869303955,
+   "site_occupation_usd_per_dmt": 0.19767298948422635,
+   "wharfage_usd_per_dmt": 2.0034,
+   "documented_subtotal_usd_per_dmt": 2.7726242764146223
+  },
+  {
+   "vessel": "MR1 ~20,000 GT",
+   "berth": "24 h berth (about 1,500 t/h)",
+   "wharfage_basis": "volumetric 1.198 RT per tonne (0.835 kg/L, 1 RT = 1 m3 if that is the basis)",
+   "navigation_pilotage_usd_per_dmt": 0.5715512869303955,
+   "site_occupation_usd_per_dmt": 0.19767298948422635,
+   "wharfage_usd_per_dmt": 2.3992814371257487,
+   "documented_subtotal_usd_per_dmt": 3.1685057135403705
+  },
+  {
+   "vessel": "MR1 ~20,000 GT",
+   "berth": "36 h berth (about 1,000 t/h)",
+   "wharfage_basis": "1 RT per tonne",
+   "navigation_pilotage_usd_per_dmt": 0.5715512869303955,
+   "site_occupation_usd_per_dmt": 0.2965094842263395,
+   "wharfage_usd_per_dmt": 2.0034,
+   "documented_subtotal_usd_per_dmt": 2.8714607711567353
+  },
+  {
+   "vessel": "MR1 ~20,000 GT",
+   "berth": "36 h berth (about 1,000 t/h)",
+   "wharfage_basis": "volumetric 1.198 RT per tonne (0.835 kg/L, 1 RT = 1 m3 if that is the basis)",
+   "navigation_pilotage_usd_per_dmt": 0.5715512869303955,
+   "site_occupation_usd_per_dmt": 0.2965094842263395,
+   "wharfage_usd_per_dmt": 2.3992814371257487,
+   "documented_subtotal_usd_per_dmt": 3.2673422082824835
+  },
+  {
+   "vessel": "MR ~25,000 GT",
+   "berth": "24 h berth (about 1,500 t/h)",
+   "wharfage_basis": "1 RT per tonne",
+   "navigation_pilotage_usd_per_dmt": 0.7015442764146218,
+   "site_occupation_usd_per_dmt": 0.19767298948422635,
+   "wharfage_usd_per_dmt": 2.0034,
+   "documented_subtotal_usd_per_dmt": 2.902617265898848
+  },
+  {
+   "vessel": "MR ~25,000 GT",
+   "berth": "24 h berth (about 1,500 t/h)",
+   "wharfage_basis": "volumetric 1.198 RT per tonne (0.835 kg/L, 1 RT = 1 m3 if that is the basis)",
+   "navigation_pilotage_usd_per_dmt": 0.7015442764146218,
+   "site_occupation_usd_per_dmt": 0.19767298948422635,
+   "wharfage_usd_per_dmt": 2.3992814371257487,
+   "documented_subtotal_usd_per_dmt": 3.298498703024597
+  },
+  {
+   "vessel": "MR ~25,000 GT",
+   "berth": "36 h berth (about 1,000 t/h)",
+   "wharfage_basis": "1 RT per tonne",
+   "navigation_pilotage_usd_per_dmt": 0.7015442764146218,
+   "site_occupation_usd_per_dmt": 0.2965094842263395,
+   "wharfage_usd_per_dmt": 2.0034,
+   "documented_subtotal_usd_per_dmt": 3.001453760640961
+  },
+  {
+   "vessel": "MR ~25,000 GT",
+   "berth": "36 h berth (about 1,000 t/h)",
+   "wharfage_basis": "volumetric 1.198 RT per tonne (0.835 kg/L, 1 RT = 1 m3 if that is the basis)",
+   "navigation_pilotage_usd_per_dmt": 0.7015442764146218,
+   "site_occupation_usd_per_dmt": 0.2965094842263395,
+   "wharfage_usd_per_dmt": 2.3992814371257487,
+   "documented_subtotal_usd_per_dmt": 3.39733519776671
+  },
+  {
+   "vessel": "MR2 ~30,000 GT",
+   "berth": "24 h berth (about 1,500 t/h)",
+   "wharfage_basis": "1 RT per tonne",
+   "navigation_pilotage_usd_per_dmt": 0.8315372658988482,
+   "site_occupation_usd_per_dmt": 0.19767298948422635,
+   "wharfage_usd_per_dmt": 2.0034,
+   "documented_subtotal_usd_per_dmt": 3.0326102553830747
+  },
+  {
+   "vessel": "MR2 ~30,000 GT",
+   "berth": "24 h berth (about 1,500 t/h)",
+   "wharfage_basis": "volumetric 1.198 RT per tonne (0.835 kg/L, 1 RT = 1 m3 if that is the basis)",
+   "navigation_pilotage_usd_per_dmt": 0.8315372658988482,
+   "site_occupation_usd_per_dmt": 0.19767298948422635,
+   "wharfage_usd_per_dmt": 2.3992814371257487,
+   "documented_subtotal_usd_per_dmt": 3.4284916925088234
+  },
+  {
+   "vessel": "MR2 ~30,000 GT",
+   "berth": "36 h berth (about 1,000 t/h)",
+   "wharfage_basis": "1 RT per tonne",
+   "navigation_pilotage_usd_per_dmt": 0.8315372658988482,
+   "site_occupation_usd_per_dmt": 0.2965094842263395,
+   "wharfage_usd_per_dmt": 2.0034,
+   "documented_subtotal_usd_per_dmt": 3.1314467501251877
+  },
+  {
+   "vessel": "MR2 ~30,000 GT",
+   "berth": "36 h berth (about 1,000 t/h)",
+   "wharfage_basis": "volumetric 1.198 RT per tonne (0.835 kg/L, 1 RT = 1 m3 if that is the basis)",
+   "navigation_pilotage_usd_per_dmt": 0.8315372658988482,
+   "site_occupation_usd_per_dmt": 0.2965094842263395,
+   "wharfage_usd_per_dmt": 2.3992814371257487,
+   "documented_subtotal_usd_per_dmt": 3.5273281872509368
+  }
+ ],
+ "pilotage_reading_note": "Upper bound applies the tier-II rate to whole GT; marginal reading (GT above 4,000) lowers pilotage by about AUD 2,700 per call (about USD 0.05/dMT).",
+ "documented_subtotal_range_usd_per_dmt": [
+  2.7726242764146223,
+  3.5273281872509368
+ ],
+ "model_port_plus_terminal_usd_per_dmt": 16,
+ "model_port": 4,
+ "model_terminal_wharfage": 12,
+ "unsupported_remainder_usd_per_dmt": [
+  12.472671812749063,
+  13.227375723585379
+ ],
+ "cpl_per_usd_per_dmt": 0.12729554143115135,
+ "not_quantified_publicly": [
+  "port agency fee",
+  "tugs and mooring/linesmen",
+  "launch hire",
+  "biosecurity/other statutory fees",
+  "terminal throughput and storage (commercial)",
+  "demurrage"
+ ],
+ "sources": [
+  "Port Authority of NSW, Schedule of Port Charges effective 1 July 2025 (PDF read), s2.2.1-2.2.2",
+  "NSW Ports, Port Botany Schedule of Port Charges effective 1 July 2024 (bulk liquids berths) - read via a summarising fetch tool; nswports.com.au is not reachable from the build shell, so NOT confirmed against the PDF",
+  "MMA for ACCC, import parity method, Oct 2009, Table 2-3 p16 (Brisbane, estimates, not indicative)"
+ ],
+ "mma_2009_cross_check": {
+  "wharfage_share_of_ipp": [
+   0.002,
+   0.003
+  ],
+  "note": "about 0.2-0.3% of an import parity price of order USD 700-1,100/MT is USD 1.4-3.3/MT, the same order as the 2024 NSW Ports wharfage"
+ }
+}

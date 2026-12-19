@@ -1,0 +1,38 @@
+{
+  "source": "Federal Reserve Bank of New York",
+  "source_url": "https://markets.newyorkfed.org/api/rates/secured/sofr/search.csv",
+  "source_sha256": "b5c8997837dca3d6770f6d0f02ddced3669a58ce39ea65709733b9520035c8d5",
+  "observations": 748,
+  "earliest": "2023-01-03",
+  "latest": "2025-12-31",
+  "matched_fridays": 156,
+  "total_fridays": 156,
+  "missing_fridays": [],
+  "annual": {
+    "2023": {
+      "observations": 249,
+      "mean_sofr_percent": "5.007269076305220883534136546",
+      "minimum_percent": "4.30",
+      "maximum_percent": "5.40"
+    },
+    "2024": {
+      "observations": 250,
+      "mean_sofr_percent": "5.14844",
+      "minimum_percent": "4.30",
+      "maximum_percent": "5.40"
+    },
+    "2025": {
+      "observations": 249,
+      "mean_sofr_percent": "4.243493975903614457831325301",
+      "minimum_percent": "3.66",
+      "maximum_percent": "4.51"
+    }
+  },
+  "alignment": "Latest effective date strictly before Friday; conservative next-US-business-day publication proxy",
+  "classification": "OBSERVED_OVERNIGHT_BENCHMARK_NOT_EXECUTABLE_TRADE_FINANCE",
+  "caveats": [
+    "No verified intraday publication timestamp or historical revision vintage",
+    "SOFR is an overnight secured benchmark, not an importer credit facility rate",
+    "No credit spread, fees, collateral or term structure inferred"
+  ]
+}

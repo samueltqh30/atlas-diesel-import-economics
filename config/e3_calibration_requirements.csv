@@ -1,0 +1,7 @@
+variable,target_evidence,date_window,unit,evidence_class,status,notes
+TC7 freight,Baltic Exchange TC7 assessments or licensed terminal export,2023-2025,USD/MT or Worldscale,HISTORICAL_OBSERVED,PENDING,No numeric range until route and flat-rate conversion checked
+USD financing reference,NY Fed SOFR official daily series,2023-2025,percent annual,HISTORICAL_OBSERVED,PENDING,Do not equate SOFR to importer borrowing rate
+Credit spread,Documented trade finance term sheets or published comparable financing terms,2023-2025,basis points,INDUSTRY_DOCUMENTED,PENDING,Borrower and collateral specific
+Terminal costs,Sydney terminal published tariff or commercial agreement,2023-2025,USD/MT,INDUSTRY_DOCUMENTED,PENDING,Check inclusions and GST
+Wholesale discount,Contractual offtake terms or quotations,2023-2025,USD/MT,INDUSTRY_DOCUMENTED,PENDING,Do not infer from TGP alone
+Density,Australian diesel fuel quality standard applicable to each date,2023-2025,kg/L at 15C,TECHNICAL_SPECIFICATION,PENDING_HISTORICAL_VERSION,Specification range not observed distribution

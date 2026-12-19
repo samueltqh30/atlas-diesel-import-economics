@@ -1,0 +1,112 @@
+[
+  {
+    "field": "loaded_mt",
+    "value": "35000",
+    "unit": "MT",
+    "kind": "HYPOTHETICAL",
+    "basis": "Illustrative FOB Singapore purchase / delivered Sydney sale; see C1 documentation",
+    "source": "ATLAS C1 example scenario",
+    "source_url": "",
+    "as_of": ""
+  },
+  {
+    "field": "fob_usd_per_loaded_mt",
+    "value": "700",
+    "unit": "USD/MT",
+    "kind": "HYPOTHETICAL",
+    "basis": "Illustrative FOB Singapore purchase / delivered Sydney sale; see C1 documentation",
+    "source": "ATLAS C1 example scenario",
+    "source_url": "",
+    "as_of": ""
+  },
+  {
+    "field": "sale_usd_per_delivered_mt",
+    "value": "745",
+    "unit": "USD/MT",
+    "kind": "HYPOTHETICAL",
+    "basis": "Illustrative FOB Singapore purchase / delivered Sydney sale; see C1 documentation",
+    "source": "ATLAS C1 example scenario",
+    "source_url": "",
+    "as_of": ""
+  },
+  {
+    "field": "freight_usd_per_loaded_mt",
+    "value": "20",
+    "unit": "USD/MT",
+    "kind": "HYPOTHETICAL",
+    "basis": "Illustrative FOB Singapore purchase / delivered Sydney sale; see C1 documentation",
+    "source": "ATLAS C1 example scenario",
+    "source_url": "",
+    "as_of": ""
+  },
+  {
+    "field": "insurance_usd_per_loaded_mt",
+    "value": "1.5",
+    "unit": "USD/MT",
+    "kind": "HYPOTHETICAL",
+    "basis": "Illustrative FOB Singapore purchase / delivered Sydney sale; see C1 documentation",
+    "source": "ATLAS C1 example scenario",
+    "source_url": "",
+    "as_of": ""
+  },
+  {
+    "field": "port_usd_per_delivered_mt",
+    "value": "4",
+    "unit": "USD/MT",
+    "kind": "HYPOTHETICAL",
+    "basis": "Illustrative FOB Singapore purchase / delivered Sydney sale; see C1 documentation",
+    "source": "ATLAS C1 example scenario",
+    "source_url": "",
+    "as_of": ""
+  },
+  {
+    "field": "other_usd_per_loaded_mt",
+    "value": "3",
+    "unit": "USD/MT",
+    "kind": "HYPOTHETICAL",
+    "basis": "Illustrative FOB Singapore purchase / delivered Sydney sale; see C1 documentation",
+    "source": "ATLAS C1 example scenario",
+    "source_url": "",
+    "as_of": ""
+  },
+  {
+    "field": "fixed_voyage_usd",
+    "value": "50000",
+    "unit": "USD/voyage",
+    "kind": "HYPOTHETICAL",
+    "basis": "Illustrative FOB Singapore purchase / delivered Sydney sale; see C1 documentation",
+    "source": "ATLAS C1 example scenario",
+    "source_url": "",
+    "as_of": ""
+  },
+  {
+    "field": "loss_fraction",
+    "value": "0.0015",
+    "unit": "fraction",
+    "kind": "HYPOTHETICAL",
+    "basis": "Illustrative FOB Singapore purchase / delivered Sydney sale; see C1 documentation",
+    "source": "ATLAS C1 example scenario",
+    "source_url": "",
+    "as_of": ""
+  },
+  {
+    "field": "annual_interest_fraction",
+    "value": "0.06",
+    "unit": "fraction",
+    "kind": "HYPOTHETICAL",
+    "basis": "Illustrative FOB Singapore purchase / delivered Sydney sale; see C1 documentation",
+    "source": "ATLAS C1 example scenario",
+    "source_url": "",
+    "as_of": ""
+  },
+  {
+    "field": "financed_days",
+    "value": "30",
+    "unit": "days",
+    "kind": "HYPOTHETICAL",
+    "basis": "Illustrative FOB Singapore purchase / delivered Sydney sale; see C1 documentation",
+    "source": "ATLAS C1 example scenario",
+    "source_url": "",
+    "as_of": ""
+  }
+]

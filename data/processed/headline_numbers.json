@@ -1,0 +1,145 @@
+{
+  "model_version": "0.3.0",
+  "portfolio_release": "1.4.0",
+  "spread": {
+    "n_quarters": 12,
+    "n_direct": 9,
+    "n_derived": 3,
+    "lag_0d": {
+      "mean": 17.27129660900967,
+      "sd": 1.836157249575532,
+      "min": 14.341597796143233,
+      "max": 20.086573426573437,
+      "corr_dgasoil": -0.5083931555199097
+    },
+    "lag_7d": {
+      "mean": 17.083528471006346,
+      "sd": 1.4160726418235356,
+      "min": 15.358126721763085,
+      "max": 18.991608391608395,
+      "corr_dgasoil": 0.1613172707004339
+    },
+    "lag_11d": {
+      "mean": 16.94729391173307,
+      "sd": 1.7245066543183396,
+      "min": 14.842424242424244,
+      "max": 19.693663911845704,
+      "corr_dgasoil": 0.36889143541234637
+    },
+    "direct_only_lag0_mean": 17.402994616915066,
+    "derived_only_lag0_mean": 16.876202585293484,
+    "required_base": {
+      "min": 7.879864002636978,
+      "max": 8.472416303552231,
+      "mean": 8.136349728983717
+    },
+    "envelope": {
+      "min": 3.543993846390093,
+      "max": 24.72783856808493
+    },
+    "inside_envelope_lag0": 12,
+    "cushion_base_lag0": {
+      "mean": 9.134946880025954,
+      "sd": 1.9175896354843007,
+      "min": 6.219282182449044,
+      "max": 12.20670942393646
+    }
+  },
+  "named": {
+    "S_base": {
+      "mean_required": 8.136349728983717,
+      "mean_cushion": 9.134946880025952,
+      "min_cushion": 6.219282182449044,
+      "max_cushion": 12.20670942393646
+    },
+    "S_freight_port": {
+      "mean_required": 11.541769570583185,
+      "mean_cushion": 5.729527038426485,
+      "min_cushion": 2.7969212229912905,
+      "max_cushion": 8.937695442762738
+    },
+    "S_weak_offtake": {
+      "mean_required": 10.289396195132538,
+      "mean_cushion": 6.981900413877131,
+      "min_cushion": 4.055524844914604,
+      "max_cushion": 10.139904352215439
+    },
+    "S_full_cost": {
+      "mean_required": 14.076287493737665,
+      "mean_cushion": 3.1950091152720046,
+      "min_cushion": 0.2497947027042109,
+      "max_cushion": 6.50469895137098
+    }
+  },
+  "gearing": {
+    "2023": {
+      "tgp_usd_mt": 1330.0331288472007,
+      "duty_usd_mt": 382.2054306771073,
+      "duty_share": 0.28736534631162297,
+      "eps_simple": 1.403243576248094,
+      "eps_full": 1.5027934797694167,
+      "mean_max_fob": 882.1629923552545,
+      "weeks": 52
+    },
+    "2024": {
+      "tgp_usd_mt": 1255.754611197186,
+      "duty_usd_mt": 394.6875725472133,
+      "duty_share": 0.3143031043070859,
+      "eps_simple": 1.4583703182577115,
+      "eps_full": 1.5723147114379934,
+      "mean_max_fob": 795.9575963253833,
+      "weeks": 52
+    },
+    "2025": {
+      "tgp_usd_mt": 1179.598755077258,
+      "duty_usd_mt": 394.3891524643022,
+      "duty_share": 0.33434178424380556,
+      "eps_simple": 1.502272452033045,
+      "eps_full": 1.6282036948954552,
+      "mean_max_fob": 720.5856437428291,
+      "weeks": 52
+    },
+    "change_2023_2025": {
+      "tgp_pct": -11.310573436642969,
+      "fob_pct": -18.31604250151505,
+      "fob_usd_mt": -161.57734861242534,
+      "duty_usd_mt_change": 12.183721787194884,
+      "tgp_fall_pct": 11.310573436642969,
+      "fob_fall_pct": 18.31604250151505,
+      "fob_fall_usd_mt": 161.57734861242534,
+      "ratio_of_pct_moves": 1.6193734653785459
+    }
+  },
+  "gst": {
+    "voti": 38613209.53,
+    "import_gst": 3861320.953,
+    "peak_deferred": 39327369.53,
+    "peak_at_entry": 43188690.483,
+    "peak_increase_pct": 9.818406364693377,
+    "funding_cost_deferred": 225828.34648438357,
+    "funding_cost_at_entry": 242331.5264478904,
+    "saving_min": 10155.803054465754,
+    "saving_max": 16503.17996350685,
+    "duty_at_peak": 13360709.53,
+    "duty_share_of_peak": 0.33973056651572087
+  },
+  "indexation": {
+    "n_steps": 6,
+    "cargo_min": 52107.350299401194,
+    "cargo_max": 502465.52874251496,
+    "cpl_min": 0.2,
+    "cpl_max": 1.7,
+    "usd_dmt_min": 1.4910179640718564,
+    "usd_dmt_max": 14.377724550898204,
+    "weeks_lag7": 6,
+    "weeks_lag7_total": 155,
+    "weeks_lag14": 12,
+    "weeks_lag14_total": 154
+  },
+  "sens": {
+    "base_required_2025Q3": 8.122609002178297,
+    "cpl_per_10_freight": 1.273015465685339,
+    "cpl_per_10_discount": 1.2711059424868103,
+    "usd_per_dmt_per_cpl": 7.855734684477199
+  }
+}

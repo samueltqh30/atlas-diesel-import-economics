@@ -1,0 +1,41 @@
+{
+  "operating_contribution_usd": "-511402.5000",
+  "unrecoverable_import_gst_usd": "0",
+  "funding_cost_usd": "185947.0812328767123287671232",
+  "financing_adjusted_contribution_usd": "-697349.5812328767123287671232",
+  "peak_funding_usd": "28547290.0000",
+  "cash_ledger": [
+    {
+      "day": 0,
+      "net_cash_flow_usd": "-24500000",
+      "closing_balance_usd": "-24500000"
+    },
+    {
+      "day": 3,
+      "net_cash_flow_usd": "-752500.0",
+      "closing_balance_usd": "-25252500.0"
+    },
+    {
+      "day": 14,
+      "net_cash_flow_usd": "-3294790.0000",
+      "closing_balance_usd": "-28547290.0000"
+    },
+    {
+      "day": 40,
+      "net_cash_flow_usd": "26035887.5000",
+      "closing_balance_usd": "-2511402.5000"
+    },
+    {
+      "day": 55,
+      "net_cash_flow_usd": "2000000",
+      "closing_balance_usd": "-511402.5000"
+    }
+  ],
+  "classification": "HYPOTHETICAL_PARTIAL_CASH_LEDGER",
+  "limitations": [
+    "Import GST is externally supplied, not calculated.",
+    "Sales GST and its remittance timing are excluded.",
+    "Assumes all other costs paid on chosen dates and all revenue collected once.",
+    "No bank fees, credit limits, collateral, hedging or tax credits other than specified GST recovery."
+  ]
+}

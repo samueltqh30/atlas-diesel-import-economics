@@ -1,0 +1,18 @@
+{
+ "schema": "atlas-dashboard-scenarios/1",
+ "warning": "Coherent HYPOTHETICAL shocks to test one commercial story at a time. They carry no probability and no confidence interval. Magnitudes are illustrative, not calibrated.",
+ "scenarios": [
+  {"id": "adverse_sale", "label": "Adverse sale price", "description": "Offtake clears 20 USD/delivered MT further below the reference price.",
+   "changes": {"wholesale_discount_usd_per_delivered_mt": {"add": 20}}},
+  {"id": "freight_spike", "label": "Freight spike", "description": "Freight +20 USD/loaded MT and +30,000 USD fixed delay cost.",
+   "changes": {"freight_usd_per_loaded_mt": {"add": 20}, "fixed_voyage_usd": {"add": 30000}}},
+  {"id": "fx_down_10", "label": "AUD down 10%", "description": "AUD/USD 10% lower: AUD-priced sale and duty convert to fewer USD; USD costs unchanged.",
+   "changes": {"fx_usd_per_aud": {"mul": "0.90"}}},
+  {"id": "financing_up", "label": "Financing +3 pts", "description": "Funding rate 3 percentage points higher.",
+   "changes": {"funding_rate": {"add": "0.03"}}},
+  {"id": "payment_delay", "label": "Receipt delayed 30 days", "description": "Customer pays 30 days later; supplier terms unchanged.",
+   "changes": {"sale_receipt_day": {"add": 30}, "sales_gst_remit_day": {"add": 30}, "import_gst_credit_day": {"add": 30}}},
+  {"id": "loss_up", "label": "Voyage loss 0.5%", "description": "Loss fraction 0.5% instead of 0.15%.",
+   "changes": {"loss_fraction": {"set": "0.005"}}}
+ ]
+}

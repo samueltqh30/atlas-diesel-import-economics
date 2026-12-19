@@ -1,0 +1,206 @@
+{
+  "schema": "atlas-assumptions/1",
+  "version": "0.3.0",
+  "status": "AUTHORITATIVE for cost stack, timing, GST timing and financing; drift-tested against engine defaults",
+  "envelope_warning": "low/high stacks set EVERY item to its bound simultaneously. They are a deterministic envelope, not a confidence interval, and no probabilities are implied.",
+  "cargo": {
+    "loaded_mt": 35000,
+    "density_15_kg_per_litre": 0.835,
+    "density_bounds": [
+      0.82,
+      0.85
+    ],
+    "density_source": "Fuel Quality Standards (Automotive Diesel) Determination 2019 (F2019L00456) item 7; unchanged in F2025L00164",
+    "density_level": "C",
+    "cargo_source": "Baltic TC7 specification (35,000 mt CPP, Singapore to East Coast Australia), archived Jan-2026 edition",
+    "cargo_level": "C"
+  },
+  "cost_stack": [
+    {
+      "id": "freight",
+      "label": "Clean-product freight, Singapore-Sydney",
+      "unit": "USD/loaded MT",
+      "base": 20,
+      "low": 15,
+      "high": 60,
+      "evidence_level": "D",
+      "classification": "hypothetical",
+      "source": "Baltic TC7 spec archived (35kt CPP); no rate series obtained",
+      "note": "Base unchanged from v0.1 for continuity. Range is a scenario span chosen to cover orders of magnitude, NOT calibrated; AIP \"shipping\" is an AIP estimate (Level C, chart only). Replace with TC7$ or a voyage-cost build when data exist.",
+      "engine_field": "freight_usd_per_loaded_mt"
+    },
+    {
+      "id": "insurance",
+      "label": "Marine cargo insurance",
+      "unit": "USD/loaded MT",
+      "base": 1.5,
+      "low": 0.75,
+      "high": 3.0,
+      "evidence_level": "D",
+      "classification": "hypothetical",
+      "source": "none",
+      "note": "Unsupported; ACCC/AIP list insurance and loss as a landed-cost item without a figure.",
+      "engine_field": "insurance_usd_per_loaded_mt"
+    },
+    {
+      "id": "port",
+      "label": "Port dues and agency",
+      "unit": "USD/delivered MT",
+      "base": 4,
+      "low": 2,
+      "high": 8,
+      "evidence_level": "D",
+      "classification": "hypothetical",
+      "source": "none",
+      "note": "Unsupported. Part of the combined USD 16/MT port-plus-terminal line, an UNVERIFIED COMPOSITE COMMERCIAL ASSUMPTION. Published marine dues are far smaller, but that gap is not evidence the allowance is excessive: agency, tugs, mooring, terminal throughput and storage have no public tariff. See docs/PORT_TERMINAL_COST_COMPARISON.md.",
+      "engine_field": "port_usd_per_delivered_mt"
+    },
+    {
+      "id": "terminal_wharfage",
+      "label": "Terminal throughput and wharfage (combined)",
+      "unit": "USD/delivered MT",
+      "base": 12,
+      "low": 6,
+      "high": 25,
+      "evidence_level": "D",
+      "classification": "hypothetical",
+      "source": "none",
+      "note": "v0.1 \"terminal\" line; wharfage not separately identifiable without data. ACCC/AIP name both as cost lines. Part of the combined USD 16/MT port-plus-terminal line, an UNVERIFIED COMPOSITE COMMERCIAL ASSUMPTION. Published marine dues are far smaller, but that gap is not evidence the allowance is excessive: agency, tugs, mooring, terminal throughput and storage have no public tariff. See docs/PORT_TERMINAL_COST_COMPARISON.md.",
+      "engine_field": "terminal_usd_per_delivered_mt"
+    },
+    {
+      "id": "quality_premium",
+      "label": "Premium for Australian fuel standards vs Singapore 10ppm gasoil benchmark",
+      "unit": "USD/loaded MT",
+      "base": 0,
+      "low": 0,
+      "high": 15,
+      "evidence_level": "E",
+      "classification": "unsupported",
+      "source": "ACCC Dec-qtr 2025 report p5 and AIP name the premium as a cost; no figure published",
+      "note": "Explicit but UNQUANTIFIED: base 0 means \"not yet estimated\", not \"zero in reality\". High bound is an illustrative span, not evidence.",
+      "engine_field": "other_usd_per_loaded_mt"
+    },
+    {
+      "id": "other_unallocated",
+      "label": "Other costs, legacy v0.1 unallocated item",
+      "unit": "USD/loaded MT",
+      "base": 3,
+      "low": 0,
+      "high": 6,
+      "evidence_level": "E",
+      "classification": "unsupported",
+      "source": "none",
+      "note": "Legacy lump; to be decomposed or removed. Not a balancing item.",
+      "engine_field": "other_usd_per_loaded_mt"
+    },
+    {
+      "id": "fixed_voyage",
+      "label": "Fixed voyage and inspection costs",
+      "unit": "USD",
+      "base": 50000,
+      "low": 25000,
+      "high": 100000,
+      "evidence_level": "D",
+      "classification": "hypothetical",
+      "source": "none",
+      "note": "Unsupported.",
+      "engine_field": "fixed_voyage_usd"
+    },
+    {
+      "id": "delay_allowance",
+      "label": "Delay/demurrage allowance",
+      "unit": "USD",
+      "base": 0,
+      "low": 0,
+      "high": 80000,
+      "evidence_level": "D",
+      "classification": "hypothetical",
+      "source": "none",
+      "note": "Illustrative: 2 days at an assumed 40,000 USD/day. Base 0 = not modelled; not calibrated.",
+      "engine_field": "fixed_voyage_usd"
+    },
+    {
+      "id": "wholesale_discount",
+      "label": "Sale price discount to posted TGP (transacted vs list)",
+      "unit": "USD/delivered MT",
+      "base": 8,
+      "low": 0,
+      "high": 40,
+      "evidence_level": "E",
+      "classification": "unsupported",
+      "source": "ACCC: few transactions occur at TGP and some differ; no figure published",
+      "note": "Direction and size unknown.",
+      "engine_field": "wholesale_discount_usd_per_delivered_mt"
+    },
+    {
+      "id": "required_contribution",
+      "label": "Required contribution target",
+      "unit": "USD/loaded MT",
+      "base": 10,
+      "low": 0,
+      "high": 20,
+      "evidence_level": "D",
+      "classification": "hypothetical",
+      "source": "user decision parameter",
+      "note": "Decision parameter, not a market input.",
+      "engine_field": "required_contribution_usd_per_loaded_mt"
+    },
+    {
+      "id": "loss_fraction",
+      "label": "Cargo loss, loaded to discharged",
+      "unit": "fraction of loaded MT",
+      "base": 0.0015,
+      "low": 0.001,
+      "high": 0.005,
+      "evidence_level": "D",
+      "classification": "hypothetical",
+      "source": "none",
+      "note": "Unsupported.",
+      "engine_field": "loss_fraction"
+    }
+  ],
+  "finance": {
+    "funding_rate": 0.06,
+    "bridge_financed_days": 30,
+    "ledger_funding_rate": 0.06,
+    "level": "D",
+    "note": "Rate is a scenario input (SOFR observed 3.66-5.40% 2023-25; spreads unobserved). Bridge finances FOB only for 30 days; ledger finances negative cash balances. Never combine."
+  },
+  "timing": {
+    "product_payment_day": 0,
+    "freight_payment_day": 3,
+    "customs_payment_day": 14,
+    "sale_receipt_day": 40,
+    "level": "D"
+  },
+  "gst": {
+    "rate": 0.1,
+    "rate_source": "A New Tax System (Goods and Services Tax) Act 1999; ATO guidance",
+    "rate_level": "A",
+    "voti_components": [
+      "customs value",
+      "customs duty",
+      "international transport and insurance"
+    ],
+    "voti_source": "GST Act s 13-20; ACN 2005/23; ATO \"GST and imported goods\"",
+    "import_credit_day": 45,
+    "sales_gst_remit_day": 60,
+    "timing_level": "D",
+    "eligibility_assumptions": [
+      "registered for GST",
+      "taxable supplies",
+      "full input tax entitlement",
+      "deferred-GST eligibility to be confirmed with ATO/broker"
+    ]
+  },
+  "pricing": {
+    "sale_basis": "TGP_ex_GST_less_discount_gross_of_duty",
+    "note": "All sale prices are duty-paid (TGP-linked). Duty-exclusive placeholders are not permitted (audit A-21)."
+  },
+  "reference": {
+    "week": "2025-02-07",
+    "entry_lag_days": 4,
+    "note": "Illustrative decision week; entry date must lie within 0-60 days of the reference week (audit A-01)."
+  }
+}

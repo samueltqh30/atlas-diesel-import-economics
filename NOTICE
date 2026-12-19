@@ -1,0 +1,25 @@
+ATLAS (Singapore-to-Sydney diesel import economics study)
+Copyright 2026 Samuel Tan Qing Hui
+
+The original ATLAS source code in this repository (src/, app/, tools/, tests/ and the
+build and configuration scripts) is licensed under the Apache License, Version 2.0
+(see LICENSE). This licence applies ONLY to that original source code.
+
+NOT covered by the Apache-2.0 licence:
+  - The original research documents (paper, memo, factsheet, deck, figures, reports in
+    docs/): all rights reserved by the author unless a separate licence is stated in
+    writing.
+  - Third-party data and documents. In particular:
+      * ACCC quarterly petroleum-market figures are published by the Australian
+        Competition and Consumer Commission under CC BY 4.0 and carry their own
+        attribution requirement (see THIRD_PARTY_NOTICES.md).
+      * Australian Institute of Petroleum (AIP) terminal gate price data and Reserve
+        Bank of Australia (RBA) exchange-rate data are NOT included in this repository
+        and no licence to them is granted or implied. Statistics and figures computed
+        from them appear in the research documents, with the source credited; AIP has
+        not reviewed or endorsed them.
+      * Government notices and legislation are cited, not relicensed.
+  - Names, trademarks and logos of third parties.
+
+This is an independent, hypothetical study. It is not financial, tax or legal advice and
+is not professional trading experience.

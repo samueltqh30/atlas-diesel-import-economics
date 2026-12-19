@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-19",
+  "python": "3.13.18",
+  "tests_run": 237,
+  "skipped": 39,
+  "skipped_data_withheld_by_design": 39,
+  "skipped_optional_dependency_missing": 0,
+  "ok": true,
+  "warnings": 0,
+  "tree": "public"
+}

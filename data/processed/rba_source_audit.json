@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "source_series": "RBA F11.1 FXRUSD (A$1=USD)",
+  "source_sha256": {
+    "evidence/rba/2018-2022.xlsx": "e947bba24dc333a6408f52b0552e4e77a4cb53d72e6ccfa75971cf835bd27067",
+    "evidence/rba/2023-current.xlsx": "e0bbee6b83d99b04e886a873440db050d3fdfeb8ee2ed347715ee4a6b9ee44b7"
+  },
+  "source_rows": 2248,
+  "csv_rows": 2248,
+  "first_date": "2018-01-02",
+  "last_date": "2026-12-11",
+  "missing_dates": 0,
+  "extra_dates": 0,
+  "value_mismatches": 0,
+  "examples": {
+    "missing": [],
+    "extra": [],
+    "mismatches": []
+  },
+  "generated_csv_sha256": "2f64405516b0682a6964b96a168cd5e06f4508bfc026c08ed8196fd53cb43129",
+  "existing_csv_sha256": "2f64405516b0682a6964b96a168cd5e06f4508bfc026c08ed8196fd53cb43129"
+}
